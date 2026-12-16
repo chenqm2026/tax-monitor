@@ -32,6 +32,6 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add tax_announce_baseline.json
+          git add -A
           git commit -m "更新公告基准 $(date '+%Y-%m-%d %H:%M:%S')" || echo "无变化"
           git push
